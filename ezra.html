@@ -145,7 +145,7 @@ canvas{max-width:100%;border-radius:16px;background:var(--tint);display:block;ma
 .hide{display:none!important}
 .gpic{margin:-6px -6px 12px}.gpic img{width:100%;max-height:260px;object-fit:cover;border-radius:16px;display:block}.gthumb{margin:-4px -4px 8px}.gthumb img{width:100%;height:120px;object-fit:cover;border-radius:12px;display:block}</style><meta property="og:title" content="עזרא ונחמיה — משחקי למידה">
 <meta property="og:description" content="40 משחקי למידה באהבת ה׳ על עזרא ונחמיה">
-<meta property="og:image" content="https://yudataub.github.io/kol-toda-og/og/sr-ketuvim-ezra.jpg">
+<meta property="og:image" content="https://www.kol-toda.co.il/kol-toda-og/og/sr-ketuvim-ezra.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://www.kol-toda.co.il/ketuvim/ezra.html">
@@ -170,7 +170,7 @@ var KEY="ketuvim5_"+B.id+"_";
 var HEB="אבגדהוזחטיכלמנסעפצקרשת";
 var FIN={"ך":"כ","ם":"מ","ן":"נ","ף":"פ","ץ":"צ"};
 function norm(s){return String(s).replace(/[֑-ׇ]/g,"").replace(/[ךםןףץ]/g,function(c){return FIN[c]}).replace(/[^א-ת]/g,"")}
-function gpic(i,cls){var id="ezra-"+(i<10?"0":"")+i;var d=h("div",{cls:cls});d.innerHTML='<img src="https://yudataub.github.io/kol-toda-img-4/ketuvim/img/'+id+'.webp" alt="" loading="lazy" onerror="this.parentNode.style.display=\'none\'">';return d}
+function gpic(i,cls){var id="ezra-"+(i<10?"0":"")+i;var d=h("div",{cls:cls});d.innerHTML='<img src="https://www.kol-toda.co.il/kol-toda-img-4/ketuvim/img/'+id+'.webp" alt="" loading="lazy" onerror="this.parentNode.style.display=\'none\'">';return d}
 function chLabel(c){return B.chName?B.chName(c,heNum):heNum(c)}
 function heNum(n){var o="",v=[[400,"ת"],[300,"ש"],[200,"ר"],[100,"ק"],[90,"צ"],[80,"פ"],[70,"ע"],[60,"ס"],[50,"נ"],[40,"מ"],[30,"ל"],[20,"כ"],[10,"י"],[9,"ט"],[8,"ח"],[7,"ז"],[6,"ו"],[5,"ה"],[4,"ד"],[3,"ג"],[2,"ב"],[1,"א"]];
  if(n===15)return "ט״ו";if(n===16)return "ט״ז";for(var i=0;i<v.length;i++)while(n>=v[i][0]){o+=v[i][1];n-=v[i][0]}return o.length>1?o.slice(0,-1)+"״"+o.slice(-1):o+"׳"}
